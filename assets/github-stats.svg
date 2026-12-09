@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220">
+  <defs><clipPath id="lang-bar"><rect x="445" y="82" width="375" height="12" rx="6"/></clipPath></defs>
+  <rect width="860" height="220" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="32" y="38" fill="#7dcfff" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="bold">$ gh stats --verbose</text>
+  <line x1="32" y1="52" x2="828" y2="52" stroke="#21262d" stroke-width="1"/>
+
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="13">
+    <text x="32" y="84" fill="#8b949e">Commits (1y)</text>
+    <text x="380" y="84" fill="#e6edf3" font-weight="bold" text-anchor="end">0</text>
+    <text x="32" y="112" fill="#8b949e">Pull Requests</text>
+    <text x="380" y="112" fill="#e6edf3" font-weight="bold" text-anchor="end">0</text>
+    <text x="32" y="140" fill="#8b949e">Issues Opened</text>
+    <text x="380" y="140" fill="#e6edf3" font-weight="bold" text-anchor="end">0</text>
+    <text x="32" y="168" fill="#8b949e">Stars Earned</text>
+    <text x="380" y="168" fill="#e0af68" font-weight="bold" text-anchor="end">0</text>
+    <text x="32" y="196" fill="#8b949e">Public Repos</text>
+    <text x="380" y="196" fill="#7aa2f7" font-weight="bold" text-anchor="end">25</text>
+  </g>
+
+  <line x1="414" y1="68" x2="414" y2="200" stroke="#21262d" stroke-width="1"/>
+  <text x="445" y="72" fill="#8b949e" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Most Used Languages</text>
+  <g clip-path="url(#lang-bar)">
+  <rect x="445" y="82" width="99" height="12" fill="#7aa2f7"/>
+  <rect x="544" y="82" width="99" height="12" fill="#e0af68"/>
+  <rect x="643" y="82" width="79" height="12" fill="#9ece6a"/>
+  <rect x="722" y="82" width="39" height="12" fill="#7dcfff"/>
+  <rect x="761" y="82" width="39" height="12" fill="#bb9af7"/>
+  <rect x="800" y="82" width="20" height="12" fill="#f7768e"/>
+  </g>
+  <circle cx="450" cy="118" r="4.5" fill="#7aa2f7"/><text x="461" y="122" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Python <tspan fill="#8b949e">26.3%</tspan></text>
+  <circle cx="640" cy="118" r="4.5" fill="#e0af68"/><text x="651" y="122" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">JavaScript <tspan fill="#8b949e">26.3%</tspan></text>
+  <circle cx="450" cy="146" r="4.5" fill="#9ece6a"/><text x="461" y="150" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">CSS <tspan fill="#8b949e">21.1%</tspan></text>
+  <circle cx="640" cy="146" r="4.5" fill="#7dcfff"/><text x="651" y="150" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Jupyter Notebook <tspan fill="#8b949e">10.5%</tspan></text>
+  <circle cx="450" cy="174" r="4.5" fill="#bb9af7"/><text x="461" y="178" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">EJS <tspan fill="#8b949e">10.5%</tspan></text>
+  <circle cx="640" cy="174" r="4.5" fill="#f7768e"/><text x="651" y="178" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Verilog <tspan fill="#8b949e">5.3%</tspan></text>
+</svg>

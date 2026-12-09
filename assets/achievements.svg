@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200">
+  <rect width="860" height="200" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="24" y="34" fill="#7dcfff" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="bold">$ cat achievements.log</text>
+  <line x1="24" y1="48" x2="836" y2="48" stroke="#21262d" stroke-width="1"/>
+  <text x="24" y="78" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5"><tspan fill="#bb9af7" font-weight="bold">[2026]</tspan> <tspan fill="#e6edf3" font-weight="bold">Flipkart GRID 8.0</tspan><tspan fill="#8b949e"> — </tspan><tspan fill="#c0caf5">National Semi-Finalist</tspan></text>
+  <text x="24" y="110" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5"><tspan fill="#e0af68" font-weight="bold">[CP  ]</tspan> <tspan fill="#e6edf3" font-weight="bold">LeetCode &amp; Codolio</tspan><tspan fill="#8b949e"> — </tspan><tspan fill="#c0caf5">Global Rating 1979 (Top 2.8%) · 1550+ Solved · Codolio Rank #2,300</tspan></text>
+  <text x="24" y="142" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5"><tspan fill="#9ece6a" font-weight="bold">[CP  ]</tspan> <tspan fill="#e6edf3" font-weight="bold">CodeChef</tspan><tspan fill="#8b949e"> — </tspan><tspan fill="#c0caf5">3-Star Rated Competitive Programmer</tspan></text>
+  <text x="24" y="174" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5"><tspan fill="#7dcfff" font-weight="bold">[2024]</tspan> <tspan fill="#e6edf3" font-weight="bold">JEE Mains &amp; Adv.</tspan><tspan fill="#8b949e"> — </tspan><tspan fill="#c0caf5">Top 1 Percentile among 1.4M candidates · NIT Warangal</tspan></text>
+</svg>

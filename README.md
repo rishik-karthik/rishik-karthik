@@ -2,112 +2,150 @@
 
 ### `$ neofetch --full`
 
-<img src="./assets/neofetch.svg" alt="Pippari Rishik Karthik neofetch system card" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode.svg" />
+  <img alt="Pippari Rishik Karthik — neofetch system card showing education, languages, stack and stats" src="./assets/dark_mode.svg" width="860" />
+</picture>
 
-**Pre-final year B.Tech (EEE) student with a Minor in Computer Science at NIT Warangal.**  
-Building full-stack web &amp; mobile apps, real-time WebRTC pipelines, and LLM/Computer Vision systems — [Email](mailto:rishikkarthik976@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rishik-karthik-96919b313) · [Codolio](https://codolio.com/profile/rishikkarthik) · [LeetCode](https://leetcode.com/u/rishik_karthik23/)
+<br/>
+
+<samp>
+Pre-final year EEE undergrad (CSE Minor) @ NIT Warangal · building full-stack web/mobile apps, real-time WebRTC systems, and AI pipelines.<br/>
+Currently open to SWE / ML internships and collaborations — <a href="mailto:rishikkarthik976@gmail.com">let's talk</a>.
+</samp>
 
 </div>
 
 ---
 
-### 📊 Activity Graph
-> Contribution heatmap
+## 📊 Activity Graph
+
+> *Contribution heatmap*
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rishik-karthik&bg_color=0d1117&color=7aa2f7&line=7dcfff&point=bb9af7&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/contrib-heatmap-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-heatmap-light.svg" />
+  <img alt="GitHub contribution heatmap showing daily commit activity over the past year" src="./assets/contrib-heatmap-dark.svg" width="860" />
+</picture>
+
 </div>
 
 ---
 
-### 📟 GitHub Stats
-> `$ gh stats --verbose`
+## 📟 GitHub Stats
+
+> *`$ gh stats --verbose`*
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rishik-karthik&show_icons=true&bg_color=0d1117&title_color=7aa2f7&icon_color=7dcfff&text_color=c0caf5&hide_border=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishik-karthik&layout=compact&bg_color=0d1117&title_color=7aa2f7&text_color=c0caf5&hide_border=true" alt="Top Languages" />
+
+<img src="./assets/github-stats.svg" alt="GitHub stats dashboard — commits, PRs, issues, stars and language breakdown" width="860" />
+
 </div>
 
 ---
 
-### 🎹 Tech Stack
-> Keys I press daily
+## 🎹 Tech Stack
+
+> *Keys I press daily*
 
 <div align="center">
-  <img src="./assets/keyboard.svg" alt="3D Mechanical Keyboard Tech Stack" width="100%" />
+
+<img src="./assets/techstack-3d-dark.svg" alt="Tech stack displayed as a 3D mechanical keyboard — C, C++, Python, JavaScript, TypeScript, React, React Native, Node.js, Express, Flask, LangChain, Docker, MongoDB, MySQL and more" width="860" />
+
 </div>
 
 ---
 
-### ⚔️ Competitive Programming & Achievements
-> **LeetCode:** `1979` Global Rating (Top `2.8%`) · `1550+` Problems Solved | **Codolio:** Global Rank `2,300` | **CodeChef:** `3★` | **Flipkart GRID 8.0:** National Semi-Finalist
+## ⚔️ Competitive Programming
 
 <div align="center">
-  <a href="https://leetcode.com/u/rishik_karthik23/">
-    <img height="195em" src="https://leetcard.jacoblin.cool/rishik_karthik23?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Questions and Heatmap" />
-    <img height="195em" src="https://leetcard.jacoblin.cool/rishik_karthik23?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode Contest Rating Graph" />
-  </a>
-</div>
-
----
-
-### 🛸 Projects
-> `$ ls -la ./projects/`
 
 <table>
   <tr>
-    <th align="left" width="26%">Project</th>
-    <th align="left" width="54%">Architecture &amp; Stack</th>
-    <th align="left" width="20%">Links</th>
-  </tr>
-  <tr>
-    <td valign="top"><strong>📹 NexMeet</strong><br/><sub>Video Conference Platform (2025)</sub></td>
-    <td valign="top">Scalable full-stack video conferencing platform with JWT-based session auth and low-latency peer-to-peer (P2P) WebRTC audio/video streaming.<br/><br/><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>WebRTC</code></td>
-    <td valign="top"><a href="https://nexmeet-jkhf.onrender.com">Live Demo</a><br/><a href="https://github.com/rishik-karthik/NexMeet">Source Code</a></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>🏋️ AI Gym Coach</strong><br/><sub>Real-Time Pose Analysis (2026)</sub></td>
-    <td valign="top">Real-time computer vision pipeline using WebRTC and MediaPipe for workout pose landmark detection, paired with Groq LLM feedback and a Text-to-Speech (TTS) audio coaching pipeline.<br/><br/><code>Python</code> <code>MediaPipe</code> <code>WebRTC</code> <code>Groq LLM</code> <code>TTS</code> <code>Streamlit</code></td>
-    <td valign="top"><a href="https://ai-gym-bro.netlify.app">Live Demo</a><br/><a href="https://github.com/rishik-karthik/ai_coach_backend">Source Code</a></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>🎮 TZ-SDC Games</strong><br/><sub>Real-Time Event Dashboard (2025)</sub></td>
-    <td valign="top">Full-stack real-time event dashboard for Technozion SDC GAMES managing concurrent user profiles and live game states.<br/><br/><code>Full-Stack</code> <code>Real-Time Sync</code> <code>State Management</code></td>
-    <td valign="top"><a href="https://github.com/rishik-karthik/SDC_GAMES_S2">Source Code</a></td>
+    <td align="center" width="50%">
+
+[![LeetCode Questions & Heatmap](https://leetcard.jacoblin.cool/rishik_karthik23?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&bg=0D1117)](https://leetcode.com/u/rishik_karthik23/)
+
+</td>
+    <td align="center" width="50%">
+
+[![LeetCode Contest Rating Graph](./assets/lc-rating.svg)](https://leetcode.com/u/rishik_karthik23/)
+
+</td>
   </tr>
 </table>
 
+<samp>
+<a href="https://codolio.com/profile/rishikkarthik">Codolio (Global #2,300 · 1550+ Solved)</a> · <a href="https://leetcode.com/u/rishik_karthik23/">LeetCode (1979 · Top 2.8%)</a> · CodeChef (3★)
+</samp>
+
+</div>
+
 ---
 
-### 💼 Experience & Leadership
-> `$ cat experience.json | jq '.[]'`
+## 🛸 Projects
 
-```json
-[
-  {
-    "role": "Development Team (Web and App Development)",
-    "organization": "Noblex (Student Startup), Warangal",
-    "period": "Nov 2025 - Present",
-    "highlights": [
-      "Engineered a personalized LinkedIn-style 'For You' content discovery feed using React Native and TypeScript with type-safe UI components and native animations",
-      "Built a real-time messaging architecture with instantaneous message synchronization for campus networking",
-      "Refactored frontend interfaces to reduce client-side rendering overhead during high-traffic events supporting 500+ concurrent users"
-    ]
-  },
-  {
-    "role": "Executive Member",
-    "organization": "Software Development Club (SDC), NIT Warangal",
-    "period": "Sep 2024 - Present",
-    "highlights": [
-      "Architected and shipped full-stack web applications and real-time event platforms for campus-wide technical fests"
-    ]
-  },
-  {
-    "role": "Additional Secretary",
-    "organization": "Research and Development Club (R&D), NIT Warangal",
-    "period": "Jul 2025 - Dec 2025",
-    "highlights": [
-      "Organized technical workshops, project showcases, and student research initiatives"
-    ]
-  }
-]
+> *`$ ls -la ./projects/`*
+
+<div align="center">
+
+<img src="./assets/projects.svg" alt="Featured projects — NexMeet (WebRTC video conference), AI Gym Coach (real-time MediaPipe + Groq LLM pose analysis), TZ-SDC Games (real-time event dashboard)" width="860" />
+
+<br/>
+
+<samp>
+<strong>NexMeet:</strong> <a href="https://nexmeet-jkhf.onrender.com">Live</a> · <a href="https://github.com/rishik-karthik/NexMeet">Repo</a> &nbsp;|&nbsp;
+<strong>AI Gym Coach:</strong> <a href="https://ai-gym-bro.netlify.app">Live</a> · <a href="https://github.com/rishik-karthik/ai_coach_backend">Repo</a> &nbsp;|&nbsp;
+<strong>TZ-SDC Games:</strong> <a href="https://github.com/rishik-karthik/SDC_GAMES_S2">Repo</a>
+</samp>
+
+</div>
+
+---
+
+## 🏆 Achievements
+
+> *`$ cat achievements.log`*
+
+<div align="center">
+
+<img src="./assets/achievements.svg" alt="Achievements — Flipkart GRID 8.0 National Semi-Finalist, LeetCode 1979, Codolio #2300, JEE Top 1%" width="860" />
+
+</div>
+
+---
+
+## 💼 Experience
+
+> *`$ cat experience.json | jq '.[]'`*
+
+<div align="center">
+
+<img src="./assets/timeline-horizontal.svg" alt="Work experience and leadership timeline — Web & App Developer at Noblex (2025-Present), Executive Member at SDC NITW (2024-Present), Additional Secretary at R&D Club NITW (2025)" width="860" />
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="mailto:rishikkarthik976@gmail.com"><img src="https://img.shields.io/badge/Email-rishikkarthik976%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rishik" /></a>
+&nbsp;
+<a href="https://linkedin.com/in/rishik-karthik-96919b313"><img src="https://img.shields.io/badge/LinkedIn-Pippari%20Rishik%20Karthik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+&nbsp;
+<a href="https://github.com/rishik-karthik"><img src="https://img.shields.io/badge/GitHub-rishik--karthik-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+&nbsp;
+<a href="https://codolio.com/profile/rishikkarthik"><img src="https://img.shields.io/badge/Codolio-rishikkarthik-FF6B00?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codolio profile" /></a>
+
+<br/>
+
+<img src="./assets/footer-typing.svg" alt="Animated typing footer" width="600" />
+
+<sub>Crafted with precision &amp; code · Pippari Rishik Karthik © 2026</sub>
+
+*Building something with full-stack systems, WebRTC, or AI? → [rishikkarthik976@gmail.com](mailto:rishikkarthik976@gmail.com)*
+
+</div>
