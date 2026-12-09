@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="294" viewBox="0 0 860 294">
+  <rect width="860" height="294" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="27" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="27" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="32" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="40" cy="35" r="2.5" fill="#7aa2f7"/>
+  <text x="73" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">C</text>
+  <rect x="129" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="129" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="134" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="142" cy="35" r="2.5" fill="#7aa2f7"/>
+  <text x="175" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">C++</text>
+  <rect x="231" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="231" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="236" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="244" cy="35" r="2.5" fill="#e0af68"/>
+  <text x="277" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Python</text>
+  <rect x="333" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="333" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="338" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="346" cy="35" r="2.5" fill="#e0af68"/>
+  <text x="379" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">JS ES6+</text>
+  <rect x="435" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="435" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="440" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="448" cy="35" r="2.5" fill="#7dcfff"/>
+  <text x="481" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">TS</text>
+  <rect x="537" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="537" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="542" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="550" cy="35" r="2.5" fill="#9ece6a"/>
+  <text x="583" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">SQL</text>
+  <rect x="639" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="639" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="644" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="652" cy="35" r="2.5" fill="#ff9e64"/>
+  <text x="685" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">HTML5</text>
+  <rect x="741" y="27" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="741" y="22" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="746" y="27" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="754" cy="35" r="2.5" fill="#7aa2f7"/>
+  <text x="787" y="55" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">CSS3</text>
+  <rect x="27" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="27" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="32" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="40" cy="101" r="2.5" fill="#7dcfff"/>
+  <text x="73" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">React</text>
+  <rect x="129" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="129" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="134" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="142" cy="101" r="2.5" fill="#7dcfff"/>
+  <text x="175" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">RNative</text>
+  <rect x="231" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="231" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="236" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="244" cy="101" r="2.5" fill="#9ece6a"/>
+  <text x="277" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Node.js</text>
+  <rect x="333" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="333" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="338" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="346" cy="101" r="2.5" fill="#c0caf5"/>
+  <text x="379" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Express</text>
+  <rect x="435" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="435" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="440" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="448" cy="101" r="2.5" fill="#c0caf5"/>
+  <text x="481" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Flask</text>
+  <rect x="537" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="537" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="542" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="550" cy="101" r="2.5" fill="#7dcfff"/>
+  <text x="583" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Tailwind</text>
+  <rect x="639" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="639" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="644" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="652" cy="101" r="2.5" fill="#9ece6a"/>
+  <text x="685" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">REST</text>
+  <rect x="741" y="93" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="741" y="88" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="746" y="93" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="754" cy="101" r="2.5" fill="#7aa2f7"/>
+  <text x="787" y="121" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Docker</text>
+  <rect x="27" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="27" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="32" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="40" cy="167" r="2.5" fill="#bb9af7"/>
+  <text x="73" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">LLMs</text>
+  <rect x="129" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="129" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="134" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="142" cy="167" r="2.5" fill="#9ece6a"/>
+  <text x="175" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">LangChain</text>
+  <rect x="231" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="231" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="236" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="244" cy="167" r="2.5" fill="#7dcfff"/>
+  <text x="277" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">RAG</text>
+  <rect x="333" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="333" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="338" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="346" cy="167" r="2.5" fill="#ff9e64"/>
+  <text x="379" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">MediaPipe</text>
+  <rect x="435" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="435" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="440" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="448" cy="167" r="2.5" fill="#7aa2f7"/>
+  <text x="481" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">NumPy</text>
+  <rect x="537" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="537" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="542" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="550" cy="167" r="2.5" fill="#bb9af7"/>
+  <text x="583" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Pandas</text>
+  <rect x="639" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="639" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="644" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="652" cy="167" r="2.5" fill="#7aa2f7"/>
+  <text x="685" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">MySQL</text>
+  <rect x="741" y="159" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="741" y="154" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="746" y="159" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="754" cy="167" r="2.5" fill="#9ece6a"/>
+  <text x="787" y="187" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">MongoDB</text>
+  <rect x="27" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="27" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="32" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="40" cy="233" r="2.5" fill="#ff9e64"/>
+  <text x="73" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Firebase</text>
+  <rect x="129" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="129" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="134" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="142" cy="233" r="2.5" fill="#9ece6a"/>
+  <text x="175" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Supabase</text>
+  <rect x="231" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="231" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="236" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="244" cy="233" r="2.5" fill="#7dcfff"/>
+  <text x="277" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Render</text>
+  <rect x="333" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="333" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="338" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="346" cy="233" r="2.5" fill="#7dcfff"/>
+  <text x="379" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Netlify</text>
+  <rect x="435" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="435" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="440" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="448" cy="233" r="2.5" fill="#f7768e"/>
+  <text x="481" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Git</text>
+  <rect x="537" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="537" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="542" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="550" cy="233" r="2.5" fill="#c0caf5"/>
+  <text x="583" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">GitHub</text>
+  <rect x="639" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="639" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="644" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="652" cy="233" r="2.5" fill="#e0af68"/>
+  <text x="685" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">Linux</text>
+  <rect x="741" y="225" width="92" height="52" rx="9" fill="#090c10"/>
+  <rect x="741" y="220" width="92" height="52" rx="9" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="746" y="225" width="82" height="39" rx="6" fill="#1f242d"/>
+  <circle cx="754" cy="233" r="2.5" fill="#ff9e64"/>
+  <text x="787" y="253" fill="#e6edf3" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" text-anchor="middle">MATLAB</text>
+</svg>
