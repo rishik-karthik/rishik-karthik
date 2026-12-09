@@ -171,94 +171,36 @@ def build_neofetch_svg(stats, mode="dark"):
     if mode == "dark":
         bg, border, div, title_bar = "#0d1117", "#30363d", "#21262d", "#8b949e"
         key_c, val_c, head_c = "#7aa2f7", "#c0caf5", "#7dcfff"
-        hex_fill, hex_inner = "#161b22", "#0d1117"
-        grad_1, grad_2, grad_3 = "#7aa2f7", "#7dcfff", "#bb9af7"
-        pill_bg, pill_border, pill_text = "#1c212b", "#384152", "#bb9af7"
-        pill2_bg, pill2_border, pill2_text = "#13221b", "#264635", "#9ece6a"
     else:
         bg, border, div, title_bar = "#ffffff", "#d0d7de", "#e5e7eb", "#57606a"
         key_c, val_c, head_c = "#0969da", "#24292f", "#0550ae"
-        hex_fill, hex_inner = "#f6f8fa", "#ffffff"
-        grad_1, grad_2, grad_3 = "#0969da", "#0550ae", "#8250df"
-        pill_bg, pill_border, pill_text = "#fbefff", "#d8b9ff", "#8250df"
-        pill2_bg, pill2_border, pill2_text = "#dafbe1", "#aceebb", "#1a7f37"
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="295" viewBox="0 0 860 295">
-  <defs>
-    <linearGradient id="emblemGrad-{mode}" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="{grad_1}"/>
-      <stop offset="50%" stop-color="{grad_2}"/>
-      <stop offset="100%" stop-color="{grad_3}"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="860" height="295" rx="12" fill="{bg}" stroke="{border}" stroke-width="1.5"/>
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290">
+  <rect width="860" height="290" rx="12" fill="{bg}" stroke="{border}" stroke-width="1.5"/>
   <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
   <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
   <circle cx="64" cy="20" r="6" fill="#27c93f"/>
   <text x="430" y="24" fill="{title_bar}" font-family="JetBrains Mono, Consolas, monospace" font-size="12" text-anchor="middle">rishik@nitw: ~ — neofetch --full</text>
   <line x1="0" y1="36" x2="860" y2="36" stroke="{div}" stroke-width="1"/>
 
-  <!-- Vector Circuit + Code Emblem -->
-  <g>
-    <!-- Outer orbital ring -->
-    <circle cx="118" cy="118" r="64" fill="none" stroke="{border}" stroke-width="1" stroke-dasharray="3 4"/>
-
-    <!-- PCB trace pins & solder nodes -->
-    <g stroke="{grad_1}" stroke-width="1.4" fill="none" opacity="0.85">
-      <path d="M 71 106 L 52 106 L 44 98"/>
-      <path d="M 71 130 L 52 130 L 44 138"/>
-      <path d="M 165 106 L 184 106 L 192 98"/>
-      <path d="M 165 130 L 184 130 L 192 138"/>
-      <line x1="118" y1="64" x2="118" y2="51"/>
-      <line x1="118" y1="172" x2="118" y2="185"/>
-    </g>
-    <g fill="{grad_2}">
-      <circle cx="44" cy="98" r="2.5"/>
-      <circle cx="44" cy="138" r="2.5"/>
-      <circle cx="192" cy="98" r="2.5"/>
-      <circle cx="192" cy="138" r="2.5"/>
-      <circle cx="118" cy="51" r="2.5"/>
-      <circle cx="118" cy="185" r="2.5"/>
-    </g>
-
-    <!-- Outer & inner hexagons -->
-    <polygon points="118,64 165,91 165,145 118,172 71,145 71,91" fill="{hex_fill}" stroke="url(#emblemGrad-{mode})" stroke-width="2.2" stroke-linejoin="round"/>
-    <polygon points="118,73 157,95.5 157,140.5 118,163 79,140.5 79,95.5" fill="{hex_inner}" stroke="{border}" stroke-width="1" stroke-linejoin="round"/>
-
-    <!-- EEE AC sine wave + PRK monogram -->
-    <path d="M 103 91 Q 110.5 82 118 91 T 133 91" fill="none" stroke="{grad_2}" stroke-width="1.8" stroke-linecap="round"/>
-    <text x="118" y="124" fill="{head_c}" font-family="JetBrains Mono, Consolas, monospace" font-size="22" font-weight="bold" letter-spacing="2" text-anchor="middle">PRK</text>
-    <text x="118" y="143" fill="{title_bar}" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="1.5" text-anchor="middle">NITW '28</text>
-
-    <!-- Degree & CGPA badge pills -->
-    <rect x="42" y="196" width="152" height="22" rx="11" fill="{pill_bg}" stroke="{pill_border}" stroke-width="1"/>
-    <text x="118" y="211" fill="{pill_text}" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="bold" text-anchor="middle">EEE + CSE MINOR</text>
-
-    <rect x="52" y="224" width="132" height="22" rx="11" fill="{pill2_bg}" stroke="{pill2_border}" stroke-width="1"/>
-    <text x="118" y="239" fill="{pill2_text}" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="bold" text-anchor="middle">CGPA: 9.19 / 10</text>
-  </g>
-
-  <line x1="214" y1="54" x2="214" y2="262" stroke="{div}" stroke-width="1"/>
-
   <g font-family="JetBrains Mono, Consolas, monospace" font-size="13">
-    <text x="235" y="66" fill="{head_c}" font-weight="bold">Pippari Rishik Karthik (rishik-karthik@github)</text>
-    <text x="235" y="82" fill="{border}">------------------------------------------------------------</text>
-    <text x="235" y="102"><tspan fill="{key_c}" font-weight="bold">Education:</tspan><tspan fill="{val_c}"> NIT Warangal · B.Tech EEE (9.19) + CSE Minor (8.5)</tspan></text>
-    <text x="235" y="122"><tspan fill="{key_c}" font-weight="bold">Languages:</tspan><tspan fill="{val_c}"> C, C++, Python, JavaScript (ES6+), TypeScript, SQL</tspan></text>
-    <text x="235" y="142"><tspan fill="{key_c}" font-weight="bold">Web &amp; App:</tspan><tspan fill="{val_c}"> React.js, React Native, Node.js, Express, Flask, Docker</tspan></text>
-    <text x="235" y="162"><tspan fill="{key_c}" font-weight="bold">AI &amp; ML:  </tspan><tspan fill="{val_c}"> Computer Vision, LLMs, LangChain, RAG, MediaPipe</tspan></text>
-    <text x="235" y="182"><tspan fill="{key_c}" font-weight="bold">CP Rank:  </tspan><tspan fill="{val_c}"> LeetCode 1979 (Top 2.8% · 1550+ Solved) · Codolio #2300</tspan></text>
-    <text x="235" y="202"><tspan fill="{key_c}" font-weight="bold">Honors:   </tspan><tspan fill="{val_c}"> Flipkart GRID 8.0 National Semi-Finalist · JEE Top 1%</tspan></text>
-    <text x="235" y="222"><tspan fill="{key_c}" font-weight="bold">GitHub:   </tspan><tspan fill="{val_c}"> {stats['public_repos']} Public Repos · {stats['stars']} Stars · {stats['followers']} Followers</tspan></text>
+    <text x="32" y="66" fill="{head_c}" font-weight="bold">Pippari Rishik Karthik (rishik-karthik@github)</text>
+    <line x1="32" y1="80" x2="828" y2="80" stroke="{border}" stroke-width="1"/>
+    <text x="32" y="102"><tspan fill="{key_c}" font-weight="bold">Education:</tspan><tspan fill="{val_c}"> NIT Warangal · B.Tech EEE (9.19) + CSE Minor (8.5)</tspan></text>
+    <text x="32" y="122"><tspan fill="{key_c}" font-weight="bold">Languages:</tspan><tspan fill="{val_c}"> C, C++, Python, JavaScript (ES6+), TypeScript, SQL</tspan></text>
+    <text x="32" y="142"><tspan fill="{key_c}" font-weight="bold">Web &amp; App:</tspan><tspan fill="{val_c}"> React.js, React Native, Node.js, Express, Flask, Docker</tspan></text>
+    <text x="32" y="162"><tspan fill="{key_c}" font-weight="bold">AI &amp; ML:  </tspan><tspan fill="{val_c}"> Computer Vision, LLMs, LangChain, RAG, MediaPipe</tspan></text>
+    <text x="32" y="182"><tspan fill="{key_c}" font-weight="bold">CP Rank:  </tspan><tspan fill="{val_c}"> LeetCode 1979 (Top 2.8% · 1550+ Solved) · Codolio #2300</tspan></text>
+    <text x="32" y="202"><tspan fill="{key_c}" font-weight="bold">Honors:   </tspan><tspan fill="{val_c}"> Flipkart GRID 8.0 National Semi-Finalist · JEE Top 1%</tspan></text>
+    <text x="32" y="222"><tspan fill="{key_c}" font-weight="bold">GitHub:   </tspan><tspan fill="{val_c}"> {stats['public_repos']} Public Repos · {stats['stars']} Stars · {stats['followers']} Followers</tspan></text>
 
-    <rect x="235" y="244" width="24" height="14" rx="3" fill="#f7768e"/>
-    <rect x="265" y="244" width="24" height="14" rx="3" fill="#ff9e64"/>
-    <rect x="295" y="244" width="24" height="14" rx="3" fill="#e0af68"/>
-    <rect x="325" y="244" width="24" height="14" rx="3" fill="#9ece6a"/>
-    <rect x="355" y="244" width="24" height="14" rx="3" fill="#7dcfff"/>
-    <rect x="385" y="244" width="24" height="14" rx="3" fill="#7aa2f7"/>
-    <rect x="415" y="244" width="24" height="14" rx="3" fill="#bb9af7"/>
+    <rect x="32" y="244" width="24" height="14" rx="3" fill="#f7768e"/>
+    <rect x="62" y="244" width="24" height="14" rx="3" fill="#ff9e64"/>
+    <rect x="92" y="244" width="24" height="14" rx="3" fill="#e0af68"/>
+    <rect x="122" y="244" width="24" height="14" rx="3" fill="#9ece6a"/>
+    <rect x="152" y="244" width="24" height="14" rx="3" fill="#7dcfff"/>
+    <rect x="182" y="244" width="24" height="14" rx="3" fill="#7aa2f7"/>
+    <rect x="212" y="244" width="24" height="14" rx="3" fill="#bb9af7"/>
   </g>
 </svg>"""
     filename = "assets/dark_mode.svg" if mode == "dark" else "assets/light_mode.svg"
