@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="192" viewBox="0 0 860 192">
   <rect width="860" height="192" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
-  <text x="59" y="34" fill="#0969da" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="bold">64 contributions in the last year</text>
+  <text x="59" y="34" fill="#0969da" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="bold">63 contributions in the last year</text>
   <text x="801" y="34" fill="#57606a" font-family="JetBrains Mono, Consolas, monospace" font-size="12" text-anchor="end">@rishik-karthik</text>
   <rect x="59" y="54" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="59" y="68" width="11" height="11" rx="2.5" fill="#ebedf0"/>
@@ -358,8 +358,8 @@
   <rect x="759" y="96" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="759" y="110" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="759" y="124" width="11" height="11" rx="2.5" fill="#ebedf0"/>
-  <rect x="759" y="138" width="11" height="11" rx="2.5" fill="#b6e3ff"/>
-  <rect x="773" y="54" width="11" height="11" rx="2.5" fill="#0969da"/>
+  <rect x="759" y="138" width="11" height="11" rx="2.5" fill="#ebedf0"/>
+  <rect x="773" y="54" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="773" y="68" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="773" y="82" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="773" y="96" width="11" height="11" rx="2.5" fill="#b6e3ff"/>
@@ -369,7 +369,7 @@
   <rect x="787" y="54" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="787" y="68" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="787" y="82" width="11" height="11" rx="2.5" fill="#ebedf0"/>
-  <rect x="787" y="96" width="11" height="11" rx="2.5" fill="#0969da"/>
+  <rect x="787" y="96" width="11" height="11" rx="2.5" fill="#0a3069"/>
   <rect x="787" y="110" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="787" y="124" width="11" height="11" rx="2.5" fill="#ebedf0"/>
   <rect x="787" y="138" width="11" height="11" rx="2.5" fill="#ebedf0"/>

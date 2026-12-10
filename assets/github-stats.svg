@@ -6,7 +6,7 @@
 
   <g font-family="JetBrains Mono, Consolas, monospace" font-size="13">
     <text x="32" y="84" fill="#8b949e">Commits (1y)</text>
-    <text x="380" y="84" fill="#e6edf3" font-weight="bold" text-anchor="end">50</text>
+    <text x="380" y="84" fill="#e6edf3" font-weight="bold" text-anchor="end">49</text>
     <text x="32" y="112" fill="#8b949e">Pull Requests</text>
     <text x="380" y="112" fill="#e6edf3" font-weight="bold" text-anchor="end">0</text>
     <text x="32" y="140" fill="#8b949e">Issues Opened</text>
@@ -20,17 +20,17 @@
   <line x1="414" y1="68" x2="414" y2="200" stroke="#21262d" stroke-width="1"/>
   <text x="445" y="72" fill="#8b949e" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Most Used Languages</text>
   <g clip-path="url(#lang-bar)">
-  <rect x="445" y="82" width="89" height="12" fill="#3572A5"/>
-  <rect x="534" y="82" width="89" height="12" fill="#f1e05a"/>
-  <rect x="623" y="82" width="70" height="12" fill="#663399"/>
-  <rect x="693" y="82" width="65" height="12" fill="#DA5B0B"/>
-  <rect x="758" y="82" width="38" height="12" fill="#3178c6"/>
+  <rect x="445" y="82" width="96" height="12" fill="#3572A5"/>
+  <rect x="541" y="82" width="87" height="12" fill="#f1e05a"/>
+  <rect x="628" y="82" width="68" height="12" fill="#663399"/>
+  <rect x="696" y="82" width="63" height="12" fill="#DA5B0B"/>
+  <rect x="759" y="82" width="37" height="12" fill="#3178c6"/>
   <rect x="796" y="82" width="24" height="12" fill="#e34c26"/>
   </g>
-  <circle cx="450" cy="118" r="4.5" fill="#3572A5"/><text x="461" y="122" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Python <tspan fill="#8b949e">23.7%</tspan></text>
-  <circle cx="640" cy="118" r="4.5" fill="#f1e05a"/><text x="651" y="122" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">JavaScript <tspan fill="#8b949e">23.6%</tspan></text>
-  <circle cx="450" cy="146" r="4.5" fill="#663399"/><text x="461" y="150" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">CSS <tspan fill="#8b949e">18.7%</tspan></text>
-  <circle cx="640" cy="146" r="4.5" fill="#DA5B0B"/><text x="651" y="150" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Jupyter Notebook <tspan fill="#8b949e">17.4%</tspan></text>
-  <circle cx="450" cy="174" r="4.5" fill="#3178c6"/><text x="461" y="178" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">TypeScript <tspan fill="#8b949e">10.1%</tspan></text>
-  <circle cx="640" cy="174" r="4.5" fill="#e34c26"/><text x="651" y="178" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">HTML <tspan fill="#8b949e">6.5%</tspan></text>
+  <circle cx="450" cy="118" r="4.5" fill="#3572A5"/><text x="461" y="122" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Python <tspan fill="#8b949e">25.7%</tspan></text>
+  <circle cx="640" cy="118" r="4.5" fill="#f1e05a"/><text x="651" y="122" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">JavaScript <tspan fill="#8b949e">23.1%</tspan></text>
+  <circle cx="450" cy="146" r="4.5" fill="#663399"/><text x="461" y="150" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">CSS <tspan fill="#8b949e">18.2%</tspan></text>
+  <circle cx="640" cy="146" r="4.5" fill="#DA5B0B"/><text x="651" y="150" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">Jupyter Notebook <tspan fill="#8b949e">16.9%</tspan></text>
+  <circle cx="450" cy="174" r="4.5" fill="#3178c6"/><text x="461" y="178" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">TypeScript <tspan fill="#8b949e">9.8%</tspan></text>
+  <circle cx="640" cy="174" r="4.5" fill="#e34c26"/><text x="651" y="178" fill="#c0caf5" font-family="JetBrains Mono, Consolas, monospace" font-size="12">HTML <tspan fill="#8b949e">6.4%</tspan></text>
 </svg>
